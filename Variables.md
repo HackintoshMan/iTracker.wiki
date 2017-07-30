@@ -3,11 +3,15 @@ A variable is created for each iDevice and the location of that device to each i
 For example, if you have 2 iDevices:
 * Jill's iPhone
 * Dan's iPhone
+
 And you have 3 iLocations:
+
 * Home
 * Jill's Work
 * Dan's Work
+
 Then you will end up with 6 variables:
+
 * distance_from_Jill's-iPhone_to_Home
 * distance_from_Jill's-iPhone_to_Jill's-Work
 * distance_from_Jill's-iPhone_to_Dan's-Work
