@@ -1,4 +1,4 @@
-## Distance from/to
+## Distance from/to (miles/kilometers)
 A variable is created for each iDevice and the location of that device to each iLocation. The value will be the distance from the iDevice to the iLocation.
 
 For example, if you have 2 iDevices:
@@ -22,7 +22,7 @@ Then you will end up with 6 variables:
 
 These variables update every time new data is received from the iCloud API.
 
-## Polling Period
+## Polling Period (seconds)
 The plugin will pull the value from `polling_period` in order to determine the frequency that the plugin should check the iDevice's location. The reason this is stored in a variable instead of the plugin configuration is so that you can schedule the update frequency. This means that you could change the update frequency at night when everyone is sleeping to a much less frequent value.
 
 Polling the locations too frequently can case significant battery use on the devices, so keep that in mind when scheduling the frequency of the polling.
