@@ -2,7 +2,7 @@ This plugin uses a library called pyicloud in order to connect to iCloud. You ca
 
 This library already comes bundled with the plugin, so you do not need to download anything extra.
 
-## Requirement:
+## Before you start:
 In order for this plugin to function, you need to run a python script that comes with the plugin in order to install some necessary libraries.
 
 ### Step 1:
@@ -13,5 +13,6 @@ You can close the finder window and focus on the terminal window. Type `ls` and 
 
 ### Step 3:
 "setup.py" handles installed the required libraries for you, so you simply need to execute it. To do this type `sudo python setup.py install`.
+
 
 You should now be ready to log into iCloud! Follow the [Logging into iCloud](https://github.com/HackintoshMan/iTracker/wiki/Logging-into-iCloud) page for more information.
