@@ -14,4 +14,4 @@ You can close the finder window and focus on the terminal window. Type `ls` and 
 ### Step 3:
 "setup.py" handles installed the required libraries for you, so you simply need to execute it. To do this type `sudo python setup.py install`.
 
-You should now be ready to log into iCloud! Follow the "Logging into iCloud" page for more information.
+You should now be ready to log into iCloud! Follow the [Logging into iCloud](https://github.com/HackintoshMan/iTracker/wiki/Logging-into-iCloud) page for more information.
