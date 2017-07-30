@@ -12,4 +12,6 @@ Open up a finder window and a terminal window next to each other. In the finder 
 You can close the finder window and focus on the terminal window. Type `ls` and you can see a directory called "Contents". Move into that directory by typing `cd Contents` and pressing return. Type `ls` again and you can see 2 files, "Info.plist" and "Server Plugin". Move into "Server Plugin" by typing `cd Server\ Plugin` and press return. Make sure you include the `\` before the space in "Server Plugin". Type `ls` and you should see a file called "setup.py"
 
 ### Step 3:
-"setup.py" handles installed the required libraries for you, so you simply need to execute it. To do this type `sudo python setup.py install`. You should now be ready to log into iCloud! Follow the "Logging into iCloud" page for more information.
+"setup.py" handles installed the required libraries for you, so you simply need to execute it. To do this type `sudo python setup.py install`.
+
+You should now be ready to log into iCloud! Follow the "Logging into iCloud" page for more information.
