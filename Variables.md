@@ -1,5 +1,6 @@
 ## Distance from/to
 A variable is created for each iDevice and the location of that device to each iLocation. The value will be the distance from the iDevice to the iLocation.
+
 For example, if you have 2 iDevices:
 * Jill's iPhone
 * Dan's iPhone
