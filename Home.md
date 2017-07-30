@@ -1,1 +1,1 @@
-This plugin uses a library called pyicloud in order to connect to iCloud. You can view it here on GitHub: https://github.com/picklepete/pyicloud if you would like to see verify that your information is only being sent right to the iCloud API.
+This plugin uses a library called pyicloud in order to connect to iCloud. You can view it here on GitHub: https://github.com/picklepete/pyicloud if you would like to verify that your information is only being sent right to the iCloud API.
